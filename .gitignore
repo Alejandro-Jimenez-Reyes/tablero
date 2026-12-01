@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+venv/
+__pycache__/
+*.csv
+# de la práctica 12: no subir el token ni los datos descargados
+token.txt
+respuesta.json
+*.png
